@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="T.STUDIO Barbershop">
+  <defs>
+    <linearGradient id="brassM" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F0D98A"/>
+      <stop offset=".5" stop-color="#C9A227"/>
+      <stop offset="1" stop-color="#8C6B1C"/>
+    </linearGradient>
+    <clipPath id="poleM"><rect x="46" y="34" width="28" height="52" rx="14"/></clipPath>
+    <pattern id="stripesM" width="16" height="16" patternUnits="userSpaceOnUse" patternTransform="rotate(24)">
+      <rect width="16" height="16" fill="#F3EDE1"/>
+      <rect width="6" height="16" fill="#B3242B"/>
+      <rect x="9" width="4" height="16" fill="#23415E"/>
+    </pattern>
+  </defs>
+
+  <circle cx="60" cy="60" r="58" fill="none" stroke="url(#brassM)" stroke-width="2.5"/>
+  <circle cx="60" cy="60" r="52" fill="none" stroke="url(#brassM)" stroke-width="1" opacity=".5"/>
+
+  <!-- barber pole -->
+  <rect x="52" y="24" width="16" height="4" rx="2" fill="url(#brassM)"/>
+  <circle cx="60" cy="21" r="4.5" fill="url(#brassM)"/>
+  <rect x="52" y="92" width="16" height="4" rx="2" fill="url(#brassM)"/>
+  <g clip-path="url(#poleM)">
+    <rect x="46" y="34" width="28" height="52" fill="url(#stripesM)"/>
+    <rect x="46" y="34" width="28" height="52" fill="url(#brassM)" opacity=".1"/>
+    <rect x="46" y="34" width="10" height="52" fill="#000" opacity=".22"/>
+  </g>
+  <rect x="46" y="34" width="28" height="52" rx="14" fill="none" stroke="url(#brassM)" stroke-width="1.8"/>
+
+  <!-- laurel sprigs -->
+  <g fill="none" stroke="url(#brassM)" stroke-width="2" stroke-linecap="round" opacity=".95">
+    <path d="M40 86c-8-5-12-14-11-23"/>
+    <path d="M80 86c8-5 12-14 11-23"/>
+  </g>
+  <g fill="url(#brassM)" opacity=".95">
+    <ellipse cx="32" cy="76" rx="4.6" ry="2.4" transform="rotate(-28 32 76)"/>
+    <ellipse cx="30" cy="66" rx="4.4" ry="2.3" transform="rotate(-12 30 66)"/>
+    <ellipse cx="31" cy="57" rx="4" ry="2.1" transform="rotate(4 31 57)"/>
+    <ellipse cx="88" cy="76" rx="4.6" ry="2.4" transform="rotate(28 88 76)"/>
+    <ellipse cx="90" cy="66" rx="4.4" ry="2.3" transform="rotate(12 90 66)"/>
+    <ellipse cx="89" cy="57" rx="4" ry="2.1" transform="rotate(-4 89 57)"/>
+  </g>
+</svg>

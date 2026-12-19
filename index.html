@@ -38,7 +38,8 @@
 <!-- Self-hosted display + text faces, preloaded to avoid a swap flash on the headline -->
 <link rel="preload" href="assets/fonts/bodoni-moda.ttf" as="font" type="font/ttf" crossorigin>
 <link rel="preload" href="assets/fonts/manrope.ttf" as="font" type="font/ttf" crossorigin>
-<link rel="stylesheet" href="assets/css/site.css">
+<link rel="stylesheet" href="assets/css/site.css?v=8">
+<script>document.documentElement.classList.add('js')</script>
 
 <script type="application/ld+json">
 {
@@ -90,7 +91,7 @@
 <!-- ============ MASTHEAD ============ -->
 <header class="masthead" id="js-header">
   <a class="brand" href="#top" aria-label="T.STUDIO Barbershop, home">
-    <img src="assets/logo.svg" alt="" width="48" height="48" fetchpriority="high">
+    <img src="assets/mark.svg" alt="" width="48" height="48" fetchpriority="high">
     <span>T.STUDIO<small>BARBERSHOP</small></span>
   </a>
 
@@ -192,7 +193,58 @@
 
     <div class="studio__grid">
       <figure class="studio__mark reveal">
-        <img src="assets/logo.svg" alt="T.STUDIO Barbershop emblem: gold laurel and barber pole around the studio wordmark" width="320" height="320" loading="lazy" decoding="async">
+        <svg class="emblem" viewBox="0 0 400 400" role="img" aria-labelledby="emblemTitle">
+          <title id="emblemTitle">T.STUDIO Barbershop emblem — a gold barber pole above the studio wordmark, ringed in brass</title>
+          <defs>
+            <linearGradient id="brass" x1="0" y1="0" x2="0.9" y2="1">
+              <stop offset="0" stop-color="#F2DC96"/>
+              <stop offset=".38" stop-color="#D4AE3E"/>
+              <stop offset=".68" stop-color="#A5821F"/>
+              <stop offset="1" stop-color="#E3C46A"/>
+            </linearGradient>
+            <linearGradient id="ivory" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#FFFFFF"/>
+              <stop offset="1" stop-color="#E9DECB"/>
+            </linearGradient>
+            <clipPath id="poleClip"><rect x="172" y="76" width="56" height="96" rx="26"/></clipPath>
+            <pattern id="poleStripes" width="26" height="26" patternUnits="userSpaceOnUse" patternTransform="rotate(26)">
+              <rect width="26" height="26" fill="#F3EDE1"/>
+              <rect width="9" height="26" fill="#B3242B"/>
+              <rect x="14" width="6" height="26" fill="#23415E"/>
+            </pattern>
+            <path id="arcBottom" d="M104 292 A 142 142 0 0 0 296 292"/>
+          </defs>
+
+          <circle cx="200" cy="200" r="188" fill="none" stroke="url(#brass)" stroke-width="2.5"/>
+          <circle cx="200" cy="200" r="177" fill="none" stroke="url(#brass)" stroke-width="1" opacity=".55"/>
+
+          <circle cx="200" cy="58" r="11" fill="url(#brass)"/>
+          <rect x="163" y="66" width="74" height="10" rx="5" fill="url(#brass)"/>
+          <g clip-path="url(#poleClip)">
+            <rect x="172" y="76" width="56" height="96" fill="url(#poleStripes)"/>
+            <rect x="172" y="76" width="20" height="96" fill="#000" opacity=".16"/>
+          </g>
+          <rect x="172" y="76" width="56" height="96" rx="26" fill="none" stroke="url(#brass)" stroke-width="2"/>
+          <rect x="163" y="172" width="74" height="10" rx="5" fill="url(#brass)"/>
+
+          <g fill="url(#brass)">
+            <path d="M108 132l4.5 8-4.5 8-4.5-8z"/>
+            <path d="M292 132l4.5 8-4.5 8-4.5-8z"/>
+          </g>
+
+          <g stroke="url(#brass)" stroke-width="1.5" opacity=".85">
+            <path d="M74 209h48"/>
+            <path d="M278 209h48"/>
+          </g>
+
+          <text x="200" y="242" text-anchor="middle" font-family="'Bodoni Moda',Didot,Georgia,serif" font-size="46" letter-spacing="2" fill="url(#ivory)">T.STUDIO</text>
+
+          <path d="M96 262h208" stroke="url(#brass)" stroke-width="1.4"/>
+
+          <text font-family="'Manrope',Helvetica,Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="6" fill="url(#brass)">
+            <textPath href="#arcBottom" startOffset="50%" text-anchor="middle">BARBERSHOP</textPath>
+          </text>
+        </svg>
         <figcaption class="studio__caption">Cape Coral · Florida</figcaption>
       </figure>
 
@@ -456,7 +508,7 @@
   <div class="wrap">
     <div class="footer__top">
       <div class="footer__brand">
-        <img src="assets/logo.svg" alt="" width="72" height="72" loading="lazy" decoding="async">
+        <img src="assets/mark.svg" alt="" width="72" height="72" loading="lazy" decoding="async">
         <div>
           <strong>T.STUDIO BARBERSHOP</strong>
           <p>Barber shop on Del Prado Boulevard, Cape Coral, Florida.</p>
@@ -492,6 +544,6 @@
   </div>
 </footer>
 
-<script src="assets/js/site.js" defer></script>
+<script src="assets/js/site.js?v=8" defer></script>
 </body>
 </html>

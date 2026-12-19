@@ -1,0 +1,38 @@
+name: Render OG image
+
+on:
+  push:
+    branches: [main]
+    paths-ignore:
+      - assets/og-image.png
+      - .github/workflows/og-image.yml
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Screenshot the OG card at 1200x630
+        run: |
+          mkdir -p assets
+          google-chrome --headless=new --no-sandbox --disable-gpu --hide-scrollbars \
+            --force-device-scale-factor=1 --window-size=1200,630 \
+            --screenshot="$PWD/assets/og-image.png" \
+            "file://$PWD/og.html"
+
+      - name: Commit if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/og-image.png
+          if git diff --cached --quiet; then
+            echo "OG image unchanged"
+          else
+            git commit -m "chore: render OG image [skip ci]"
+            git push
+          fi

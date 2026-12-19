@@ -253,8 +253,8 @@ p { margin: 0; }
   transform: translate3d(0, 0, 0);
 }
 .hero__depth--back { z-index: 0; }
-.hero__depth--mid { z-index: 1; }
-.hero__depth--front { z-index: 2; }
+.hero__depth--mid { z-index: 3; }
+.hero__depth--front { z-index: 4; }
 
 /* --- the room: warm light on a dark wall --- */
 .hero__wall {
@@ -321,29 +321,29 @@ p { margin: 0; }
   z-index: 2;
   pointer-events: none;
   background:
-    radial-gradient(118% 88% at 50% 40%, transparent 40%, rgba(5, 4, 4, 0.86) 100%),
-    linear-gradient(to top, var(--ink) 2%, rgba(11, 10, 9, 0) 44%);
+    radial-gradient(130% 100% at 42% 46%, transparent 52%, rgba(5, 4, 4, 0.55) 100%),
+    linear-gradient(to top, var(--ink) 1%, rgba(11, 10, 9, 0) 34%);
 }
 
 /* --- the barber pole, the film's central object --- */
 .pole-stage {
   position: absolute;
   left: 50%;
-  top: 30%;
+  top: 34%;
   transform: translate(-50%, -50%);
   width: clamp(5.5rem, 30vw, 8rem);
   display: grid;
   justify-items: center;
-  opacity: 0.22;
+  opacity: 0.3;
   filter: drop-shadow(0 50px 90px rgba(0, 0, 0, 0.9));
 }
-@media (min-width: 900px) {
+@media (min-width: 960px) {
   .pole-stage {
     left: auto;
-    right: 8%;
-    top: 46%;
+    right: 6%;
+    top: 48%;
     transform: translate(0, -50%);
-    width: clamp(9rem, 13vw, 13rem);
+    width: clamp(9.5rem, 13vw, 12.5rem);
     opacity: 1;
   }
 }
@@ -460,13 +460,21 @@ p { margin: 0; }
 /* hero copy */
 .hero__inner {
   position: relative;
-  z-index: 3;
+  z-index: 5;
   width: 100%;
   max-width: var(--max);
   margin-inline: auto;
   padding-inline: var(--gutter);
   display: grid;
   gap: 2rem;
+}
+@media (min-width: 960px) {
+  .hero__inner {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 0.62fr);
+    align-items: end;
+    gap: 3rem;
+  }
+  .hero__inner > * { grid-column: 1; }
 }
 
 .hero__status {
@@ -605,11 +613,13 @@ p { margin: 0; }
   background: radial-gradient(60% 60% at 50% 30%, rgba(201, 162, 39, 0.14), transparent 70%);
   pointer-events: none;
 }
-.studio__mark img {
+.studio__mark img,
+.studio__mark .emblem {
   width: min(20rem, 100%);
   margin: 0 auto;
   position: relative;
   filter: drop-shadow(0 24px 48px rgba(0, 0, 0, 0.55));
+  height: auto;
 }
 .studio__caption {
   position: relative;
@@ -992,12 +1002,13 @@ p { margin: 0; }
 
 /* ---------- reveal ---------- */
 
-.reveal {
+.reveal { opacity: 1; transform: none; }
+.js .reveal {
   opacity: 0;
   transform: translate3d(0, 26px, 0);
   transition: opacity 0.9s var(--ease), transform 0.9s var(--ease);
 }
-.reveal.is-in { opacity: 1; transform: none; }
+.js .reveal.is-in { opacity: 1; transform: none; }
 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after {

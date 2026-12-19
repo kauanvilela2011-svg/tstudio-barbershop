@@ -2,67 +2,102 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=1200">
 <meta name="robots" content="noindex">
 <title>OG card — T.STUDIO Barbershop</title>
-<link rel="stylesheet" href="assets/css/site.css">
 <style>
-  html, body { margin: 0; height: 100%; background: #0b0a09; }
-  body { display: grid; place-items: center; }
+  @font-face {
+    font-family: "Bodoni Moda";
+    src: url("assets/fonts/bodoni-moda.ttf") format("truetype");
+    font-weight: 400; font-style: normal; font-display: block;
+  }
+  @font-face {
+    font-family: "Bodoni Moda";
+    src: url("assets/fonts/bodoni-moda-italic.ttf") format("truetype");
+    font-weight: 400; font-style: italic; font-display: block;
+  }
+  @font-face {
+    font-family: "Manrope";
+    src: url("assets/fonts/manrope.ttf") format("truetype");
+    font-weight: 400; font-style: normal; font-display: block;
+  }
+  @font-face {
+    font-family: "Manrope";
+    src: url("assets/fonts/manrope-bold.ttf") format("truetype");
+    font-weight: 700; font-style: normal; font-display: block;
+  }
+
+  :root {
+    --ink: #0b0a09;
+    --ivory: #f4efe6;
+    --ivory-dim: #cfc6b8;
+    --brass: #c9a227;
+    --brass-lt: #e8cd7c;
+    --display: "Bodoni Moda", Georgia, serif;
+    --text: "Manrope", system-ui, sans-serif;
+  }
+
+  html, body { margin: 0; width: 1200px; height: 630px; background: var(--ink); overflow: hidden; }
+
   .og {
     position: relative;
     width: 1200px;
     height: 630px;
     overflow: hidden;
-    background: radial-gradient(58% 46% at 70% 34%, rgba(201,162,39,.28), transparent 66%),
-                linear-gradient(168deg, #131110 0%, #0b0a09 46%, #070605 100%);
+    background:
+      radial-gradient(58% 46% at 74% 36%, rgba(201,162,39,.30), transparent 66%),
+      radial-gradient(90% 70% at 50% 106%, rgba(179,36,43,.13), transparent 68%),
+      linear-gradient(168deg, #131110 0%, #0b0a09 46%, #070605 100%);
     display: grid;
-    grid-template-columns: 1fr auto;
+    grid-template-columns: 1fr 400px;
     align-items: center;
-    gap: 4rem;
-    padding: 0 5rem;
-    isolation: isolate;
+    gap: 3rem;
+    padding: 0 4.5rem;
+    box-sizing: border-box;
   }
   .og::before {
     content: "";
     position: absolute;
     inset: 0;
     background-image: repeating-linear-gradient(90deg, rgba(244,239,230,.05) 0 1px, transparent 1px 11rem);
-    opacity: .5;
+    opacity: .55;
     pointer-events: none;
   }
+
   .og__copy { position: relative; z-index: 2; }
+
   .og__eyebrow {
     font-family: var(--text);
-    font-size: 15px;
+    font-size: 14px;
     font-weight: 700;
-    letter-spacing: .42em;
+    letter-spacing: .38em;
     text-transform: uppercase;
     color: var(--brass);
-    margin: 0 0 1.1rem;
+    margin: 0 0 1.4rem;
   }
   .og__title {
     font-family: var(--display);
     font-weight: 400;
-    font-size: 96px;
-    line-height: .96;
-    letter-spacing: -.02em;
+    font-size: 92px;
+    line-height: .98;
+    letter-spacing: -.025em;
     color: var(--ivory);
     margin: 0;
   }
   .og__title em { font-style: italic; color: var(--brass-lt); }
-  .og__rule { width: 72px; height: 1px; background: var(--brass); margin: 2rem 0 1.4rem; opacity: .8; }
+  .og__rule { width: 68px; height: 1px; background: var(--brass); margin: 2.1rem 0 1.5rem; opacity: .85; }
   .og__meta {
     font-family: var(--text);
-    font-size: 19px;
-    line-height: 1.6;
+    font-size: 18px;
+    line-height: 1.65;
     color: var(--ivory-dim);
     margin: 0;
   }
   .og__meta b { color: var(--ivory); font-weight: 700; }
-  .og__stars { color: var(--brass-lt); letter-spacing: .1em; }
-  .og__mark { position: relative; z-index: 2; }
-  .og__mark img { width: 340px; height: 340px; }
+  .og__stars { color: var(--brass-lt); letter-spacing: .12em; }
+
+  .og__mark { position: relative; z-index: 2; justify-self: center; }
+  .og__mark svg { width: 360px; height: 360px; display: block; }
 </style>
 </head>
 <body>
@@ -76,8 +111,59 @@
         3724 Del Prado Blvd S, Unit 3 · Mon–Sat 8am–7pm
       </p>
     </div>
+
     <div class="og__mark">
-      <img src="assets/logo.svg" alt="">
+      <svg viewBox="0 0 400 400" role="img" aria-label="T.STUDIO Barbershop emblem">
+        <defs>
+          <linearGradient id="brass" x1="0" y1="0" x2="0.9" y2="1">
+            <stop offset="0" stop-color="#F2DC96"/>
+            <stop offset=".38" stop-color="#D4AE3E"/>
+            <stop offset=".68" stop-color="#A5821F"/>
+            <stop offset="1" stop-color="#E3C46A"/>
+          </linearGradient>
+          <linearGradient id="ivory" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#FFFFFF"/>
+            <stop offset="1" stop-color="#E9DECB"/>
+          </linearGradient>
+          <clipPath id="poleClip"><rect x="172" y="76" width="56" height="96" rx="26"/></clipPath>
+          <pattern id="poleStripes" width="26" height="26" patternUnits="userSpaceOnUse" patternTransform="rotate(26)">
+            <rect width="26" height="26" fill="#F3EDE1"/>
+            <rect width="9" height="26" fill="#B3242B"/>
+            <rect x="14" width="6" height="26" fill="#23415E"/>
+          </pattern>
+          <path id="arcBottom" d="M104 292 A 142 142 0 0 0 296 292"/>
+        </defs>
+
+        <circle cx="200" cy="200" r="188" fill="none" stroke="url(#brass)" stroke-width="2.5"/>
+        <circle cx="200" cy="200" r="177" fill="none" stroke="url(#brass)" stroke-width="1" opacity=".55"/>
+
+        <circle cx="200" cy="58" r="11" fill="url(#brass)"/>
+        <rect x="163" y="66" width="74" height="10" rx="5" fill="url(#brass)"/>
+        <g clip-path="url(#poleClip)">
+          <rect x="172" y="76" width="56" height="96" fill="url(#poleStripes)"/>
+          <rect x="172" y="76" width="20" height="96" fill="#000" opacity=".16"/>
+        </g>
+        <rect x="172" y="76" width="56" height="96" rx="26" fill="none" stroke="url(#brass)" stroke-width="2"/>
+        <rect x="163" y="172" width="74" height="10" rx="5" fill="url(#brass)"/>
+
+        <g fill="url(#brass)">
+          <path d="M108 132l4.5 8-4.5 8-4.5-8z"/>
+          <path d="M292 132l4.5 8-4.5 8-4.5-8z"/>
+        </g>
+
+        <g stroke="url(#brass)" stroke-width="1.5" opacity=".85">
+          <path d="M74 209h48"/>
+          <path d="M278 209h48"/>
+        </g>
+
+        <text x="200" y="242" text-anchor="middle" font-family="'Bodoni Moda',Didot,Georgia,serif" font-size="46" letter-spacing="2" fill="url(#ivory)">T.STUDIO</text>
+
+        <path d="M96 262h208" stroke="url(#brass)" stroke-width="1.4"/>
+
+        <text font-family="'Manrope',Helvetica,Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="6" fill="url(#brass)">
+          <textPath href="#arcBottom" startOffset="50%" text-anchor="middle">BARBERSHOP</textPath>
+        </text>
+      </svg>
     </div>
   </div>
 </body>

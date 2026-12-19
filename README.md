@@ -8,10 +8,12 @@ Fonts are self-hosted in `assets/fonts`.
 
 ```
 index.html          the page
-og.html             the 1200x630 social card, rendered at that exact size
+og.html             1200x630 social card, screenshotted to assets/og-image.png
 assets/css/site.css  all styling
 assets/js/site.js    header state, reveal, parallax, live open/closed status
-assets/logo.svg      the emblem
+assets/logo.svg      the emblem, with the wordmark
+assets/mark.svg      emblem without the wordmark, for the 48px header slot
+assets/og-image.png  rendered from og.html by .github/workflows/og-image.yml
 assets/fonts/        Bodoni Moda + Manrope
 site.webmanifest     PWA metadata
 ```

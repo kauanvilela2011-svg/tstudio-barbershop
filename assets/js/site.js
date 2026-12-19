@@ -24,8 +24,7 @@
      Reveal on entry — one observer, unobserved once shown
      --------------------------------------------------------------------- */
   var revealables = document.querySelectorAll(".reveal");
-  if ("IntersectionObserver" in window && !reduceMotion.matches) {
-    var revealer = new IntersectionObserver(
+  if ("IntersectionObserver" in window && !reduceMotion.matches) {    var revealer = new IntersectionObserver(
       function (entries) {
         for (var i = 0; i < entries.length; i++) {
           if (entries[i].isIntersecting) {
