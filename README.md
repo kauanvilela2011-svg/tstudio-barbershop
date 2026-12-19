@@ -26,8 +26,14 @@ Deployed by GitHub Actions (`.github/workflows/pages.yml`) on every push to `mai
 
 The source listing supplied the address, hours, category, star ratings and the
 "good to know" amenities only. It contained no service prices, no review text and
-a redacted phone number, so:
+a phone number that was redacted in the brief (`[PHONE_...]`), so:
 
 - service names describe ordinary barbering work and no prices are stated;
-- no review quotations are reproduced anywhere on the page;
-- the phone number appears as a `tel:` link wherever it is referenced.
+- no review quotations are reproduced anywhere on the page, and the ratings are
+  shown as the listing states them, labelled as Yelp ratings;
+- no phone number is printed or dialled: a `tel:` link built from a redacted
+  value would dial nothing, and inventing one for a real business is worse. The
+  calls to action point at Google Maps directions and the Yelp listing instead.
+
+If the shop's real number is added, restore the `tel:` links and put the
+`"telephone"` field back into the JSON-LD block in `index.html`.
