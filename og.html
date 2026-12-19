@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>OG card — T.STUDIO Barbershop</title>
+<link rel="stylesheet" href="assets/css/site.css">
+<style>
+  html, body { margin: 0; height: 100%; background: #0b0a09; }
+  body { display: grid; place-items: center; }
+  .og {
+    position: relative;
+    width: 1200px;
+    height: 630px;
+    overflow: hidden;
+    background: radial-gradient(58% 46% at 70% 34%, rgba(201,162,39,.28), transparent 66%),
+                linear-gradient(168deg, #131110 0%, #0b0a09 46%, #070605 100%);
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: center;
+    gap: 4rem;
+    padding: 0 5rem;
+    isolation: isolate;
+  }
+  .og::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-image: repeating-linear-gradient(90deg, rgba(244,239,230,.05) 0 1px, transparent 1px 11rem);
+    opacity: .5;
+    pointer-events: none;
+  }
+  .og__copy { position: relative; z-index: 2; }
+  .og__eyebrow {
+    font-family: var(--text);
+    font-size: 15px;
+    font-weight: 700;
+    letter-spacing: .42em;
+    text-transform: uppercase;
+    color: var(--brass);
+    margin: 0 0 1.1rem;
+  }
+  .og__title {
+    font-family: var(--display);
+    font-weight: 400;
+    font-size: 96px;
+    line-height: .96;
+    letter-spacing: -.02em;
+    color: var(--ivory);
+    margin: 0;
+  }
+  .og__title em { font-style: italic; color: var(--brass-lt); }
+  .og__rule { width: 72px; height: 1px; background: var(--brass); margin: 2rem 0 1.4rem; opacity: .8; }
+  .og__meta {
+    font-family: var(--text);
+    font-size: 19px;
+    line-height: 1.6;
+    color: var(--ivory-dim);
+    margin: 0;
+  }
+  .og__meta b { color: var(--ivory); font-weight: 700; }
+  .og__stars { color: var(--brass-lt); letter-spacing: .1em; }
+  .og__mark { position: relative; z-index: 2; }
+  .og__mark img { width: 340px; height: 340px; }
+</style>
+</head>
+<body>
+  <div class="og">
+    <div class="og__copy">
+      <p class="og__eyebrow">Barber shop · Cape Coral, Florida</p>
+      <h1 class="og__title">Good hair,<br><em>cut properly.</em></h1>
+      <div class="og__rule"></div>
+      <p class="og__meta">
+        <span class="og__stars">★★★★★</span> <b>5.0</b> · 9 ratings<br>
+        3724 Del Prado Blvd S, Unit 3 · Mon–Sat 8am–7pm
+      </p>
+    </div>
+    <div class="og__mark">
+      <img src="assets/logo.svg" alt="">
+    </div>
+  </div>
+</body>
+</html>

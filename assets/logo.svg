@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="T.STUDIO Barbershop emblem">
+  <defs>
+    <linearGradient id="brass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F0D98A"/>
+      <stop offset=".45" stop-color="#C9A227"/>
+      <stop offset=".75" stop-color="#8C6B1C"/>
+      <stop offset="1" stop-color="#E4C56B"/>
+    </linearGradient>
+    <linearGradient id="ivory" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#EDE3D2"/>
+    </linearGradient>
+    <clipPath id="pole"><rect x="-26" y="-52" width="52" height="104" rx="4"/></clipPath>
+    <pattern id="stripes" width="26" height="26" patternUnits="userSpaceOnUse" patternTransform="rotate(28)">
+      <rect width="26" height="26" fill="#F3EDE1"/>
+      <rect width="9" height="26" fill="#B3242B"/>
+      <rect x="13" width="6" height="26" fill="#23415E"/>
+    </pattern>
+  </defs>
+
+  <rect width="400" height="400" fill="#0B0A09"/>
+  <circle cx="200" cy="200" r="196" fill="none" stroke="url(#brass)" stroke-width="2"/>
+  <circle cx="200" cy="200" r="186" fill="none" stroke="url(#brass)" stroke-width="1" opacity=".55"/>
+  <circle cx="200" cy="200" r="150" fill="none" stroke="url(#brass)" stroke-width=".8" opacity=".3"/>
+
+  <!-- engraved rays -->
+  <g stroke="url(#brass)" stroke-width="1" opacity=".28">
+    <path d="M200 24v24M200 352v24M24 200h24M352 200h24"/>
+    <path d="M76 76l17 17M324 76l-17 17M76 324l17-17M324 324l-17-17"/>
+    <path d="M124 46l9 22M276 46l-9 22M46 124l22 9M354 124l-22 9M46 276l22-9M354 276l-22-9M124 354l9-22M276 354l-9-22"/>
+  </g>
+
+  <!-- corner filigree -->
+  <g fill="none" stroke="url(#brass)" stroke-width="1.6" opacity=".8">
+    <path d="M104 96c-14 0-24 10-24 24"/>
+    <path d="M296 96c14 0 24 10 24 24"/>
+    <path d="M104 304c-14 0-24-10-24-24"/>
+    <path d="M296 304c14 0 24-10 24-24"/>
+  </g>
+  <g fill="url(#brass)" opacity=".85">
+    <circle cx="86" cy="106" r="3"/><circle cx="314" cy="106" r="3"/>
+    <circle cx="86" cy="294" r="3"/><circle cx="314" cy="294" r="3"/>
+  </g>
+
+  <!-- barber pole -->
+  <g transform="translate(200 148)">
+    <ellipse cx="0" cy="62" rx="30" ry="7" fill="#000" opacity=".6"/>
+    <rect x="-32" y="-64" width="64" height="8" rx="3" fill="url(#brass)"/>
+    <circle cx="0" cy="-70" r="9" fill="url(#brass)"/>
+    <rect x="-32" y="56" width="64" height="8" rx="3" fill="url(#brass)"/>
+    <g clip-path="url(#pole)">
+      <rect x="-26" y="-52" width="52" height="104" fill="url(#stripes)"/>
+      <rect x="-26" y="-52" width="52" height="104" fill="url(#brass)" opacity=".13"/>
+    </g>
+    <rect x="-26" y="-52" width="52" height="104" rx="4" fill="none" stroke="url(#brass)" stroke-width="1.4" opacity=".8"/>
+  </g>
+
+  <!-- wordmark -->
+  <g text-anchor="middle" font-family="'Bodoni Moda','Didot','Playfair Display',Georgia,serif">
+    <path id="ruleTop" d="M96 214h208" fill="none"/>
+    <text x="200" y="286" font-size="62" letter-spacing="2" fill="url(#ivory)">T.STUDIO</text>
+  </g>
+  <g stroke="url(#brass)" stroke-width="1.4">
+    <path d="M104 296h192"/>
+    <path d="M132 306h136" opacity=".5"/>
+  </g>
+
+  <path id="arc" d="M104 300a96 96 0 0 0 192 0" fill="none"/>
+  <text font-family="'Manrope','Helvetica Neue',Arial,sans-serif" font-size="19" font-weight="700" letter-spacing="7" fill="url(#brass)" text-anchor="middle">
+    <textPath href="#arc" startOffset="50%">BARBERSHOP</textPath>
+  </text>
+
+  <g fill="url(#brass)" opacity=".7">
+    <circle cx="98" cy="240" r="2.4"/><circle cx="302" cy="240" r="2.4"/>
+  </g>
+</svg>

@@ -1,0 +1,13 @@
+{
+  "name": "T.STUDIO Barbershop",
+  "short_name": "T.STUDIO",
+  "description": "Barber shop on Del Prado Boulevard, Cape Coral, Florida.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#0b0a09",
+  "theme_color": "#0b0a09",
+  "icons": [
+    { "src": "/favicon.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/apple-touch-icon.png", "sizes": "180x180", "type": "image/png" }
+  ]
+}
